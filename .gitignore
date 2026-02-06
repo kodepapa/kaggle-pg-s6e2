@@ -1,0 +1,26 @@
+# Data
+playground-series-s6e2/
+catboost_info/
+
+# Python / uv
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# Outputs
+submissions/
+eda_*.png
